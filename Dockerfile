@@ -54,10 +54,9 @@ RUN lua5.1 tests/harness/metadata.lua \
     && python3 tests/harness/runner.py
 
 # Smoke-test the exact CLI invocation used by the HTTP API
-RUN printf 'local answer = 40 + 2\\nreturn answer\\n' > /tmp/lightsec-api-smoke.luau \\
-    && lua5.1 lightsec.lua --preset LightSec --LuaU --nocolors --out /tmp/lightsec-api-smoke.out.lua /tmp/lightsec-api-smoke.luau \\
-    && test -s /tmp/lightsec-api-smoke.out.lua \\
+RUN printf 'local answer = 40 + 2\nreturn answer\n' > /tmp/lightsec-api-smoke.luau \
+    && lua5.1 lightsec.lua --preset LightSec --LuaU --nocolors --out /tmp/lightsec-api-smoke.out.lua /tmp/lightsec-api-smoke.luau \
+    && test -s /tmp/lightsec-api-smoke.out.lua \
     && rm -f /tmp/lightsec-api-smoke.luau /tmp/lightsec-api-smoke.out.lua
-
 # Render supplies PORT; the API binds to 0.0.0.0.
 CMD ["python3", "api_server.py"]
