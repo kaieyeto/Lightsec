@@ -1,0 +1,12 @@
+{
+  "name": "LightSec 74,000-entry anti-tamper catalogue",
+  "source_counts": {
+    "catalogue_50000.lua.txt": 50000,
+    "catalogue_24000.lua.txt": 24000
+  },
+  "total_registered_checks": 74000,
+  "per_build_selection": 4,
+  "selection": "Uniform random selection across all 74,000 entries; fresh selection each time the helper is run.",
+  "runtime_notes": "The first source uses true=detected; the second uses false/nil=failed. Probe errors are skipped. Roblox API/version-specific checks may still vary by client.",
+  "build_step": "Run python tools/generate_antitamper_catalogue.py before each LightSec compilation."
+}
