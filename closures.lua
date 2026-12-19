@@ -1,26 +1,18 @@
-local scale = ... or 1
+-- This Test is Part of the Prometheus Obfuscator by levno-710
+--
+-- closures.lua
+--
+-- This Test demonstrates deterministic closure behavior.
 
-local function make_processor(seed)
-	local total = seed
-	local function add(_, ...)
-		for index = 1, select("#", ...) do
-			total = total + select(index, ...)
-		end
+local arr = {}
+for i = 1, 100 do
+	local x;
+	x = (x or 1) + i;
+	arr[i] = function()
+		return x;
 	end
-	return {
-		add = add,
-		value = function()
-			return total
-		end,
-	}
 end
 
-local checksum = 0
-for i = 1, 10000 * scale do
-	local seed = i % 31
-	local processor = make_processor(seed)
-	processor:add(i, seed * 2, i % 7)
-	checksum = checksum + processor:value()
+for _, func in ipairs(arr) do
+	print(func())
 end
-
-return checksum
