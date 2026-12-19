@@ -139,3 +139,26 @@ contents to `vendor/`. Regenerate per-file `SHA256SUMS` from those unmodified
 files. Review and update patches, exclusions, and the complete manifest; then
 verify deterministic preparation, all original baselines, and the full
 transformed suite. Keep failing supported tests enabled.
+
+
+## Private HTTP API (Render)
+
+The Docker image can run LightSec as an authenticated HTTP service. Set
+`LIGHTSEC_API_KEY` as a secret environment variable in the hosting service.
+The service refuses to start if this key is missing and listens on Render's
+`PORT` (defaulting to 10000 for local use).
+
+- `GET /health` returns service status and whether the API key is configured.
+- `POST /api/obfuscate?dialect=luau` obfuscates Luau source.
+- `POST /api/obfuscate?dialect=lua51` obfuscates Lua 5.1 source.
+
+Send the source as the raw request body with
+`Authorization: Bearer <LIGHTSEC_API_KEY>`. The upload limit is 5 MiB.
+Successful requests return the generated Lua file as
+`application/octet-stream`. The API does not enable browser CORS; call it
+from a trusted server-side Lualarp endpoint so the API key is never exposed
+in frontend JavaScript. Do not put the key in a public client bundle.
+
+Optional server settings are `LIGHTSEC_TIMEOUT_SECONDS` (default 240) and
+`LIGHTSEC_MAX_CONCURRENT` (default 2, capped at 4). The API returns generic
+errors and does not return compiler logs or submitted source in responses.

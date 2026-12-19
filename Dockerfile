@@ -53,5 +53,10 @@ RUN lua5.1 tests/harness/metadata.lua \
     && timeout 60s lua5.1 tests/harness/vm-layout.lua \
     && python3 tests/harness/runner.py
 
-# Start test runner
-ENTRYPOINT ["lua5.1", "docker-test-runner.lua"]
+# Smoke-test the exact CLI invocation used by the HTTP API
+RUN printf 'local answer = 40 + 2\nreturn answer\n' > /tmp/lightsec-api-smoke.luau \
+    && lua5.1 lightsec.lua --preset LightSec --LuaU --nocolors --out /tmp/lightsec-api-smoke.out.lua /tmp/lightsec-api-smoke.luau \
+    && test -s /tmp/lightsec-api-smoke.out.lua \
+    && rm -f /tmp/lightsec-api-smoke.luau /tmp/lightsec-api-smoke.out.lua
+# Render supplies PORT; the API binds to 0.0.0.0.
+CMD ["python3", "api_server.py"]
