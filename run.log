@@ -1,0 +1,75 @@
+[0m[35mLIGHTSEC: [0mApplying Obfuscation Pipeline to test2.lua ...
+[0m[35mLIGHTSEC: [0mParsing ...
+[0m[33mLIGHTSEC: Warning at Position 839:24, the variable "_" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 1343:161, the variable "W" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 1343:504, the variable "P" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 1343:616, the variable "P" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 2003:182, the variable "I" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 2003:379, the variable "I" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 2003:916, the variable "l" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 2003:929, the variable "I" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 2032:184, the variable "I" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 2032:256, assigning 1 value to 4 variables initializes extra variables with nil, add a nil value to silence[0m
+[0m[33mLIGHTSEC: Warning at Position 2032:1261, the variable "c" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 2032:1263, assigning 1 value to 5 variables initializes extra variables with nil, add a nil value to silence[0m
+[0m[33mLIGHTSEC: Warning at Position 2032:1273, the variable "c" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 2032:1295, assigning 3 values to 5 variables initializes extra variables with nil, add a nil value to silence[0m
+[0m[33mLIGHTSEC: Warning at Position 3262:712, the variable "I" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 12603:1935, the variable "P" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 12603:2219, the variable "a" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 12894:266, the variable "I" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 12908:966, the variable "W" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 17105:348, the variable "a" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 17105:1998, the variable "e" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 17105:2118, the variable "c" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 17105:2859, the variable "N" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 17105:2899, the variable "t" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 17105:3722, the variable "E" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 17105:5642, the variable "E" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 17105:13072, the variable "l" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 17105:16771, the variable "N" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 23098:352, the variable "N" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 25503:155, the variable "W" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 25503:164, assigning 1 value to 2 variables initializes extra variables with nil, add a nil value to silence[0m
+[0m[33mLIGHTSEC: Warning at Position 25506:97, assigning 3 values to 4 variables initializes extra variables with nil, add a nil value to silence[0m
+[0m[33mLIGHTSEC: Warning at Position 25506:126, assigning 1 value to 2 variables initializes extra variables with nil, add a nil value to silence[0m
+[0m[33mLIGHTSEC: Warning at Position 25507:181, assigning 1 value to 2 variables initializes extra variables with nil, add a nil value to silence[0m
+[0m[33mLIGHTSEC: Warning at Position 25545:96, assigning 2 values to 3 variables initializes extra variables with nil, add a nil value to silence[0m
+[0m[33mLIGHTSEC: Warning at Position 25562:25, the variable "I" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 25580:109, the variable "W" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 25870:92, the variable "l" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 30075:130, the variable "I" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 30279:19, the variable "l" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 30279:23, the variable "I" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 45126:299, assigning 1 value to 3 variables initializes extra variables with nil, add a nil value to silence[0m
+[0m[33mLIGHTSEC: Warning at Position 45305:1219, the variable "P" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 45849:352, the variable "u" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 46245:37, the variable "l" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 51895:122, assigning 1 value to 2 variables initializes extra variables with nil, add a nil value to silence[0m
+[0m[33mLIGHTSEC: Warning at Position 51895:139, assigning 1 value to 2 variables initializes extra variables with nil, add a nil value to silence[0m
+[0m[33mLIGHTSEC: Warning at Position 53887:167, the variable "P" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 55249:130, the variable "l" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 55250:137, the variable "l" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 55428:142, the variable "l" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 55914:130, the variable "l" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 56989:224, the variable "T" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 59078:540, the variable "a" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 59078:617, the variable "I" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 59078:789, the variable "N" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 59078:1525, the variable "E" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 59078:1640, the variable "p" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 59078:1812, the variable "B" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 59285:868, the variable "I" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 59368:227, the variable "W" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 59383:948, the variable "I" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 59397:621, the variable "N" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 59397:623, the variable "P" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 59412:409, the variable "c" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 59456:768, the variable "c" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 59500:411, the variable "I" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 59529:130, the variable "l" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 59529:132, the variable "I" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 60266:405, the variable "W" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 60266:407, the variable "N" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 60266:1514, the variable "I" is already defined in that scope[0m
+[0m[33mLIGHTSEC: Warning at Position 60266:1566, the variable "a" is 
